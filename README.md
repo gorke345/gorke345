@@ -10,10 +10,8 @@
 
   <h3>Connect with me:</h3>
   <p>
-    <a href="https://twitter.com/kullaniciadin" target="_blank">
-      <img src="https://skillicons.dev/icons?i=twitter" width="35" alt="Twitter" />
     </a>
-    <a href="https://linkedin.com/in/kullaniciadin" target="_blank">
+    <a href="https://linkedin.com/in/www.linkedin.com/in/görkem-özer-2994413ab" target="_blank">
       <img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn" />
     </a>
     <a href="https://instagram.com/gorke345" target="_blank">
@@ -28,6 +26,6 @@
     <img src="https://skillicons.dev/icons?i=ps,ai,figma,pr" alt="Design Skills" />
   </p>
   <p>
-    <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,tailwind,bootstrap,html,css,vercel" alt="Dev Skills" />
+    <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,html,css,vercel" alt="Dev Skills" />
   </p>
 </div>
