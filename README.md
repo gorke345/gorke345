@@ -23,9 +23,6 @@
 
   <h3>Skills:</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=,ai" alt="Design Skills" />
-  </p>
-  <p>
     <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,html,css,vercel" alt="Dev Skills" />
   </p>
 </div>
