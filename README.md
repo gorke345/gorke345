@@ -3,8 +3,7 @@
 <div align="center">
   <h3>.</h3>
 
-  <p>- 🤖 I'm currently working at <a href="https://ornek-site.com"><b>Proje veya Şirket Adı</b></a></p>
-  <p>- 📫 Reach me at <a href="mailto:eposta@adresin.com"><b>eposta@adresin.com</b></a></p>
+  <p>- 📫 Reach me at <a href="mailto:gorkemozer2010@gmail.com"><b>gorkemozer2010@gmail.com</b></a></p>
 
   <br />
 
