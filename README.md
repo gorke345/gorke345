@@ -16,6 +16,10 @@
     <a href="https://instagram.com/gorke345" target="_blank">
       <img src="https://skillicons.dev/icons?i=instagram" width="35" alt="Instagram" />
     </a>
+    </a>
+    <a href="https://devpost.com/gorkemozer2010" target="_blank">
+      <img src="https://skillicons.dev/icons?i=devpost" width="35" alt="Instagram" />
+    </a>
   </p>
 
   <br />
