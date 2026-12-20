@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Görkem</h1>
 
 <div align="center">
-  <h3> <a href="turkuazstem.com"><b>Turkuaz STEM</b></a> </h3>
+  <h3> <a href="link:turkuazstem.com"><b>Turkuaz STEM</b></a> </h3>
 
   <p>- 📫 Reach me at <a href="mailto:gorkemozer2010@gmail.com"><b>gorkemozer2010@gmail.com</b></a></p>
 
